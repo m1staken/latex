@@ -1,0 +1,80 @@
+\documentclass{article}       % Класс печатного документа.
+
+\usepackage[utf8]{inputenc}   % Кодировка исходного текста (UTF-8).
+\usepackage[T2A]{fontenc}     % Поддержка кириллицы.
+\usepackage{romannum}
+\usepackage[russian]{babel}   % Поддержка русского языка.
+\usepackage{graphicx}
+
+
+
+\begin{document}
+
+\newcommand{\boss}{Г-н Председатель}
+\boss\ заявил, что не может быть двух мнений относительно плюрализма мнений.
+\boss\ также сказал то, что думает.
+
+\newcommand{\gn}{$\alpha_tv$}
+Пусть \gn\ есть число мух в единице объёма, причём при подсчёте \gn\ учитываются особи только мужского пола.
+
+\renewcommand{\gn}{\ensuremath{\alpha_tv}}
+Пусть \gn\ есть концентрация мух, причём $\int\gn,dV=1$.
+
+{\Large \renewcommand{\Large}{\tiny}
+Большое стало \Large маленьким!}
+
+\newcommand{\F}[2]{#2_{0} \ldots #2_{#1}}
+Последовательность $\F{k}{x}$ содержит $k+1$ член.
+
+\renewcommand{\F}[2][k]{#2_0 \ldots #2_{#1}}
+Сравните $\F{x}$ и $\F[N]{x}$.
+
+{\newcommand{\good}[2]{{#1}($#2$)}
+\newcommand{\bad}[2]{#1($#2$)}
+Функция \good{\em F}{x} хорошая, а в \bad{\em G}{y} действие декларации \verb|em| распространяется на последующий текст.}
+
+\newcommand{\gb}{Англия \xspace}
+\gb расположена на небольшом острове у побережья Франции. Это неплохое местечко,\gb, чтобы там жить.
+
+\newenvironment{emi}[1][\em] {\begin{itemize} #1}{\end{itemize}}
+Это пример процедуры \texttt{emi}.
+\begin{emi}
+\item Она определена при помощи процедуры \texttt{termize}.
+\item Она имеет необязательный параметр.
+\end{emi}
+
+Это пример процедуры \texttt{emi}.
+\begin{emi}[\scshape]
+\item Она определена при помощи процедуры \texttt{termize}.
+\item Она имеет необязательный параметр.
+\end{emi}
+
+\newtheorem{teo}{Теорема}
+Теорема \ref{Пифагор}
+принадлежит Пифагору.
+\begin{teo}\label{Пифагор}
+Квадрат гипотенузы равен сумме
+квадратов катетов.
+\end{teo}
+
+\newtheorem{ttt}{Лемма}[section]
+\begin{ttt}
+Волга впадает в Каспийское море.
+\end{ttt}
+
+\newtheorem{hop}[teo]{Гипотеза}
+\begin{hop}
+Солнце восходит на востоке.
+\end{hop}
+
+\begin{teo}[Fermat]
+Нет целых чисел $n>2$, $x$, $y$
+и $z$ таких, что $x^n+y^n=z^n$.
+\end{teo}
+
+\newcounter{leaf}
+\setcounter{leaf}{(\value{page}+1)/2}
+Пока напечатано \thepage\ страниц
+на \theleaf\ листах.
+\end{document}
+

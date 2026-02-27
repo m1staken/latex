@@ -1,0 +1,56 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[utf8]{inputenc}   % Кодировка исходного текста (UTF-8).
+\usepackage[T2A]{fontenc}     % Поддержка кириллицы.
+\usepackage{romannum}
+\usepackage[russian]{babel}   % Поддержка русского языка.
+\usepackage{graphicx}  
+\usepackage{subfigure}
+\usepackage{floatflt}
+\usepackage{wrapfig}          % Обтекание текста вокруг рисунка
+
+\begin{document}
+...место. Рисунок~\ref{fig:2}
+\begin{figure}[t]
+  \centering
+  \includegraphics[height=5cm]{golfer.png}
+  \caption{Попытка к рисунку} \label{fig:2}
+\end{figure}
+в верхней части следующей страницы во входном файле...
+
+\vspace{1cm}
+
+\begin{figure}
+  \includegraphics[width=0.47\textwidth]{tiger}\hfill
+  \reflectbox{\includegraphics[width=0.47\textwidth]{tiger}}\\
+  \parbox[t]{0.47\textwidth}{\caption{Это тигр Тай}\label{fig:3}} \hfill
+  \parbox[t]{0.47\textwidth}{\caption{А это его брат-близнец Гер. 
+  \\ Он зеркальная копия Тая}\label{fig:4}}
+\end{figure}
+
+\vspace{1cm}
+
+\begin{figure}
+  \center
+  \renewcommand{\thesubfigure}{\asbuk{subfigure})}
+  \subfigure[Лай]{\includegraphics[width=0.47\textwidth]{lion2}}\hfill
+  \subfigure[Йон]{\reflectbox{\includegraphics[width=0.47\textwidth]{lion2}}}
+  \caption{Семейка львов}\label{fig:4a}
+\end{figure}
+
+\vspace{1cm}
+
+\begin{floatingfigure}[l]{4.4cm}
+  \includegraphics*[width=4.0cm]{lion1}
+  \caption{Мать Лая и Йона}\label{fig:5}
+\end{floatingfigure}
+Стандартные классы печатных документов не содержат средств размещения небольших рисунков и таблиц так, чтобы они обтекались окружающим их текстом (пример такого обтекания даёт рис. 11.5). Однако существует несколько пакетов, которые позволяют это делать. Они не входят в набор пакетов, поставляемых группой разработчиков формата LATEX, поэтому мы только упомянем некоторые из них, не углубляясь в детали. Эти и многие другие пакеты можно найти на серверах CTAN, адреса которых приведены на стр. 8.
+
+\vspace{1cm}
+
+...первая заметка на полях\marginpar{\flushleft \small
+\emph{Это заметка\\ на полях}} в данном разделе...
+
+\marginpar[\hfill $\Rightarrow$]{$\Leftarrow$}
+
+\end{document}

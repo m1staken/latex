@@ -1,0 +1,169 @@
+\documentclass{article}       % Класс печатного документа.
+\usepackage[utf8]{inputenc}   % Кодировка исходного текста (UTF-8).
+\usepackage[T2A]{fontenc}     % Поддержка кириллицы.
+\usepackage{romannum}
+\usepackage[russian]{babel}   % Поддержка русского языка.
+\usepackage{graphicx}         % Для картинок (если нужны).
+\begin{document}  
+
+Это предшествующий текст.
+\begin{center}
+{\large \em А. Милн}\\[4pt]
+Винни Пух\\ и все остальные
+\end{center}
+Этот текст следует сразу за процедурой \texttt{center}.
+
+
+\begin{flushright}
+здесь слова\\ смещены\\ вправо
+\end{flushright}
+
+
+\begin{flushleft}
+Форматирование текста с выравниванием
+по левой границе часто используют для
+печати в узкой колонке.
+\end{flushleft}
+
+
+Народная мудрость гласит:  
+\begin{quote}  
+Краткость~--- сестра таланта.  
+
+Слово~--- серебро, а  
+молчание~--- золото.  
+\end{quote}
+
+
+В отличие от процедуры \texttt{quote}  
+каждый абзац начинается с отступа:  
+\begin{quotation}  
+Для коротких фраз используется  
+\texttt{quote}.  
+
+Для выделения двух и более абзацев  
+лучше подходит \texttt{quotation}.  
+\end{quotation}
+
+
+Вот пример цитаты с выравниванием:
+\begin{quote}\flushright
+в процедуре \texttt{quote}
+использовано выравнивание текста
+вправо.
+\end{quote}
+
+\begin{verse}
+Глухой глухого звал к суду судьи глухого, \\
+Глухой кричал: <<Моя им сведена корова!>> --- \\
+<<Помилуй,--- возопил глухой в ответ,--- \\
+Сей пустошью владел ещё покойный дед>>.
+
+Судья решил: <<Чтоб не было разврата, \\
+Жените молодца, хоть девка виновата>>.
+
+\emph{А.С. Пушкин}
+\end{verse}
+
+
+\begin{itemize}
+\item Первая запись первого уровня.
+    \begin{itemize}
+    \item Первая запись второго уровня.
+    \begin{itemize}
+    \item Третий уровень.
+    \begin{itemize}
+    \item Четвертый уровень.
+    \end{itemize}
+    \end{itemize}
+    \item Вторая запись второго уровня.
+    \end{itemize}
+\item Вторая запись первого уровня.
+\end{itemize}
+
+
+\begin{itemize}
+    \item[\$] Первая запись
+    \item[\#\#] Вторая запись
+\end{itemize}
+
+
+\begin{itemize}
+\renewcommand{\labelitemi}{\#}
+    \item Первая запись
+    \item Вторая запись
+\end{itemize}
+
+
+\begin{enumerate}
+\renewcommand{\theenumi}{\Asbuk{enumi}}
+    \item Первая запись
+    \item Вторая запись
+\end{enumerate}
+
+
+\begin{description}  
+\item[Утка] Водоплавающая птица.  
+\item[Корова] Парнокопытное животное.  
+\item[\itshape Тяни-Толкай]  
+    Сказочное животное.  
+\end{description}
+
+
+\begin{description}
+\item[a6] --- метка,
+\item[вг] --- первое слово,
+\item[де] --- метка со скобками.
+\end{description}
+
+
+\newcounter{N}
+...текст, предшествующий списку.
+\begin{list}{\#\arabic{N}}{\usecounter{N}}
+\item Это первая запись списка. Обратите внимание на правую границу списка.
+\item Это вторая запись.
+\end{list}
+
+
+\begin{verbatim}  
+Добро пожаловать в {#}%ъ&$_^~!  
+Выражайтесь яснее, \TeX{}перт!  
+\end{verbatim}
+
+
+Команда \verb* "\ " вставляет принудительный пробел. \\
+
+
+\begin{description}  
+\begin{itemize}
+    \item[A\Romannum{1}] Первая запись первого уровня.
+    \item[A\Romannum{2}] Вторая запись первого уровня.
+\end{itemize}
+
+\begin{itemize}
+    \item[Абзац a)] Первая запись второго уровня.
+    \item[Абзац b)] Вторая запись второго уровня.
+\end{itemize}
+
+\begin{itemize}
+    \item[Абзац а)] Первая запись второго уровня.
+    \item[Абзац б)] Вторая запись второго уровня.
+\end{itemize}
+
+Здесь помечены записи: \Romannum{2}, \Romannum{2}{b}, \Romannum{2}{б}.
+\end{description}
+
+
+\begin{alltt}
+В процедуре \emph{alltt} можно
+переключать шрифты и набирать
+математические формулы. Например:
+\( x^{2}+y^{2}=z_{0} \).
+\end{alltt}
+Пробелы учитываются!
+
+
+Теперь \verb|\em| эквивалентно \verb|\em|.
+
+
+\end{document}

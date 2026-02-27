@@ -1,0 +1,202 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[utf8]{inputenc}   % Кодировка исходного текста (UTF-8).
+\usepackage[T2A]{fontenc}     % Поддержка кириллицы.
+\usepackage{romannum}
+\usepackage[russian]{babel}   % Поддержка русского языка.
+\usepackage{graphicx}  
+
+\begin{document} 
+...в отдельной строке:
+\[
+    \sum_{n=1}^{\infty}
+    \frac{(-1)^n}{1+n}=\ln 2.
+\]
+
+
+\begin{equation}
+    \label{math/1}
+    \int_{-\infty}^{\infty}
+    e^{-x^2}\,dx=\sqrt{\pi}.
+\end{equation}
+Это уравнение~(\ref{math/1}) на стр.~\pageref{math/1}.
+
+
+Сравните: \textit{ffi} и $ffi$.
+
+
+Сравните: 1+2=3 и $1+2=3$.
+
+
+$ \Lambda\alpha\tau\epsilon\chi \to \infty $
+
+
+$a + \hat{b} = \check{c}$
+
+
+$\vec{r} = (\hat{x}, \acute{y}, \tilde{z})$
+
+
+$\widehat{x}$, $\widehat{-x}$, $\widehat{x-y}$
+
+
+Сравните: $\vec{A} \| \vec{B}$ и $\vec{A} \parallel \vec{B}$.
+
+
+Если $x \neq y$, то \( y \nleq x+z \).
+
+
+$\not\alpha$, $\not\cup$
+
+
+$\bigcup_{n=1}^{m}(x_{n}\cup y_{n})$
+
+
+\[ \bigcup_{n=1}^{m}(x_{n}\cup y_{n}) \]
+
+
+\[ \pi(n) = \sum_{k=2}^{n}
+\left\lfloor
+\frac{\phi(k)}{k-1}
+\right\rfloor \]
+
+
+\[ \left. \frac{\frac{a+1}{b}}{\frac{c+1}{d}} \right. \]
+
+
+Сравните:
+\[
+\frac{\dfrac{a+1}{b}}{\dfrac{c+1}{d}}
+\]
+и
+\[
+\frac{a+1}{b} \bigg/ \frac{c+1}{d}
+\]
+
+
+Сравните: $1.1$ и $1\ldotp 1$. 
+
+
+$\tan\to\tg$, $\cot\to\ctg$,\\
+$\cosh\to\ch$, $\sinh\to\sh$,\\
+$\tanh\to\th$, $\coth\to\cth$,\\
+$\csc\to\cosec$, $\arctan\to\arctg$,\\
+$\arctan^{-1}\to\arcctg$.
+
+
+$x^2y$ \\
+$x_fy_2$ \\   
+$x^2y$  \\      
+$x^{2n}$  \\  
+$x^2$ \\
+$2^\alpha$  \\
+$x_2$  \\      
+$x^2y^2$  \\
+
+
+Следует различать $x^{y^z}$ и ${x^y}^z$.
+
+
+$((x^2)^3)^4$ и ${({(x^2)}^3)}^4$
+
+
+Сравните: $G+_1F_2$ и $G+{}_1F_2$
+
+
+$x^2_3 = x_3^2$
+
+
+$A^{i}{}_{jk}{}^{1}$
+
+
+$f^{\prime \prime \prime}$
+
+
+$ y'_1 + y''_2 = g'^2 $
+
+
+Сравните: $y'_1+y''_2 = g'{}^2$
+и $y'_1+{y'}'_2 = {g'}^2$.
+
+
+Пример символов переменного размера в выключной формуле  
+\[
+\int_{a}^{b} y\, dx = h \sum_{i=0}^{n-1} y_{i}
+\] и в строке
+$ \int_{a}^{b} y\, dx = h \sum_{i=0}^{n-1} y_{i} $
+
+
+\[ \int \limits_0 ^ \infty \sum \nolimits_{n = 1} ^ m \]
+
+
+Деление на $n /2$ даёт \(m+n) /n \).
+
+
+\[ x = \frac {y^2 + z/3} {4 + \frac {y}{z+a}} \]
+
+
+$ \sqrt{2} $
+$ \sqrt{2 + x}$
+$ \sqrt [3]{x^2 + \sqrt {\alpha}}$
+
+
+$\stackrel {\Leftrightarrow} {A}$
+\( A \stackrel {a'} {\rightarrow} D \)
+\( \vec{v} \stackrel{\mathrm{def}}{\equiv} (v_x, v_y, v_z)\)
+$\overline {x^2 + \overline{y}} = \underline{5z}$
+$\underbrace {a + \overbrace {b+c} + d} $
+$\underbrace{a + \overbrace{b + \cdots + c}^{5} + d}_{7}$
+$\overleftarrow {ABC + \overrightarrow {abc}}$
+
+
+\[ \begin{array}{lcr}
+a+x-y & b & 4x \\
+x+y & 2+5 & a+b \\
+x & xz & -4
+\end{array} \]
+
+
+\[
+x - \begin{array}{c} a_1 \\ \vdots \\ a_n \end{array} - \begin{array}[t]{cl} x-y & 21 \\ a+b & \begin{array}[b]{r} 16 \\ -204 \end{array} \end{array}
+\]
+
+
+\[
+\left( \begin{array}{c}  
+    \left| \begin{array}{cc}  
+    a & b \\ c & d  
+    \end{array} \right| \\ x \\ y  
+\end{array} \right)
+\]
+
+
+\[
+\sigma(x) = \left\{ 
+\begin{array}{rl} 
+-1, & \mbox{если } x>0 \\ 
+0, & \mbox{если } x=0 \\ 
+1, & \mbox{если } x<0
+\end{array} \right.
+\]
+
+
+индексный стиль \( e^{f(x)} \)
+можно заменить текстовым
+\( e^{\textstyle f(x)} \).
+
+
+\[
+x+\frac{1}{x+
+    \frac{1}{x+
+    \frac{1}{x+
+    \frac{1}{x}}}}
+\]
+
+
+\[
+x + \frac{1}{x + \displaystyle
+\frac{\mathstrut 1}{x + displaystyle
+\frac{\mathstrut 1}{x + \displaystyle 
+\frac{\mathstrut 1}{x}}}}
+\]
+\end{document}

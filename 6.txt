@@ -1,0 +1,310 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[cp1251]{inputenc}
+\usepackage[english, russian]{babel}
+\usepackage{amsmath}
+\usepackage{array,longtable}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[T2A]{fontenc}     % Поддержка кириллицы.
+\usepackage{hhline} 
+\usepackage{dcolumn}
+\usepackage{delarray}
+\usepackage{tabularx}
+\usepackage[table]{xcolor}
+
+\setcounter{LTchunksize}{10}
+
+\begin{document}
+
+\begin{center}
+\begin{tabular}{|l|c|r|}
+\hline
+Романов & Пётр & император \\ \hline
+Кутузов & Михаил & генерал \\ \hline
+Курчатов & Игорь & физик \\ \hline
+\end{tabular}
+\end{center}
+
+\vspace{1cm}
+
+\begin{tabular}{|ll|l|lll|} 
+\cline{1-2} \cline{4-6}
+\multicolumn{2}{|c|}{\slshape Imparfait} & \hspace{7mm} & \multicolumn{3}{c|}{\slshape Plus-que-parfait} \\
+\cline{1-2} \cline{4-6}
+j' & \`{e}tais & & j' & avais & \'{e}t\'{e} \\ 
+tu & \`{e}tais & & tu & avais & \'{e}t\'{e} \\
+il & \`{e}tait & & il & avait & \'{e}t\'{e} \\
+nous & \`{e}tions & & nous & avions & \'{e}t\'{e} \\
+vous & \`{e}tiez & & vous & aviez & \'{e}t\'{e} \\
+ils & \`{e}taient & & ils & avaient & \'{e}t\'{e} \\
+\cline{1-2} \cline{4-6}
+\end{tabular}
+
+\vspace{1cm}
+
+\begin{tabular}{|r||r@{--}l|p{1.5in}|} \hline
+    \multicolumn{4}{|c|}{Животноводство} \\ \hline\hline
+        & \multicolumn{2}{c|}{Цены}
+            & \\ \cline{2-3}
+    \multicolumn{1}{|c||}{Год} 
+        & \multicolumn{1}{r@{\,\vline\,}}{мин.} 
+            & макс. & \multicolumn{1}{c|}{Примечания} \\ \hline
+    1971 & 97  & 245 & Неудачный год для фермеров на Западе \\ \hline
+    72   & 245 & 245 & {\raggedright Уменьшение продаж из-за суровой зимы} \\ \hline
+\end{tabular}
+
+\vspace{1cm}
+
+\begin{tabular*}{65mm}{|r@{.}l@{\extracolsep{\fill}}%
+    cr@{\extracolsep{0pt}:}l|}
+        \multicolumn{5}{c}{\underline{Таблица}} \\
+        12345 & 6789  & abcde & fghi & initial \\
+        1237 & 589 &  abch & efh & partial \\
+        6238 & 57941  & abch & egida & full \\
+\end{tabular*}
+
+\vspace{1cm}
+
+\begin{tabular}{|l|l|}
+\hline
+Tекст1 & Текст2 \\
+Tекст3 & Tекст4 \\
+\hline
+\end{tabular}
+
+\vspace{1cm}
+
+\begin{tabular}{|@{}l|l@{}|}
+\hline
+Tекст1 & Текст2 \\
+Tекст3 & Tекст4 \\
+\hline
+\end{tabular}
+
+\vspace{1cm}
+
+\begin{tabular}{|@{}l@{}|l|}
+\hline
+Tекст1 & Текст2 \\
+Tекст3 & Tекст4 \\
+\hline
+\end{tabular}
+
+
+\begin{tabular}[t]{|c|>{\bfseries}c|>{\itshape}c|}
+\hline A & B & C \\ \hline 100 & 10 & 1 \\ \hline
+\end{tabular}
+
+\vspace{1cm}
+
+\setlength{\extrarowheight}{3pt}
+\begin{tabular}[t]{|c|>{\bfseries}c|>{\itshape}c|}
+\hline A & B & C \\ \hline 100 & 10 & 1 \\ \hline
+\end{tabular}
+
+\vspace{1cm}
+
+\begin{tabular}
+{|c! {\setlength{\arrayrulewidth}{3pt}\vline}c|>{\itshape}c|}
+\hline A & B & C \\ \hline 100 & 10 & 1 \\ \hline
+\end{tabular}
+
+\vspace{1cm}
+
+\begin{tabular}[t]{llll}
+если & a>b, & тo & |a-b|=a-b \\
+если & a=b, & тo & |a-b|=0 \\
+если & a<b, & тo & |a-b|=b-a \\
+\end{tabular}
+
+\vspace{1cm}
+
+\newcolumntype{X}{llll}
+\begin{tabular}{X}
+если & a>b, & тo & |a-b|=a-b \\
+если & a=b, & тo & |a-b|=0 \\
+если & a<b, & тo & |a-b|=b-a \\
+\end{tabular}
+
+\vspace{1cm}
+
+\begin{tabular}{|D{.}{.}{-1}|D{.}{.}{2}|D{.}{.}{3}|D{,}{,}{3}|}
+1.2   & 1.2   &1.2    &1,2    \\
+1121.2& 1121.2&861.20 &674,29 \\
+184   & 184   &10     &69     \\
+.4    & .4    &.4     &,4 
+\end{tabular}
+
+\vspace{1cm}
+
+\begin{tabular}[t]{|D{.}{\cdot}{-1}|D{.}{\cdot}{1}|D{.}{\cdot}{1}|}
+\multicolumn{1}{|c|}{head} & 
+\multicolumn{1}{c|}{head} & 
+\multicolumn{1}{c|}{head}   \\ [3pt]
+1.2     & 1.2     & 1.2     \\
+11212.2 & 11212.2 & 11212.2 \\
+.4      & .4      & .4      \\
+\end{tabular}
+
+\vspace{1cm}
+
+\begin{tabular}[t]{|D{.}{\cdot}{-1}|D{.}{\cdot}{1}|D{.}{\cdot}{3}|}
+\multicolumn{1}{|c|}{heading} & 
+\multicolumn{1}{c|}{heading} & 
+\multicolumn{1}{c|}{heading} \\ 
+1.2     & 1.2     & 1.2     \\
+.4      & .4      & .4      \\
+\end{tabular}
+
+\vspace{1cm}
+
+Сравните таблицу
+\begin{tabular}{|l|l|}
+без команды \verb+\hline+
+\end{tabular}
+и таблицу
+\begin{tabular}{|l|l|}
+\hline
+с командой \verb+\hline+ \\
+\hline
+\end{tabular}
+на одной строке.
+
+\vspace{1cm}
+
+Сравните таблицу
+\begin{tabular}[t]{|l|}
+без команды\\ \verb|\firstline|
+\end{tabular}
+и таблицу
+\begin{tabular}[t]{|l|} \firsthline
+с командой\\ \verb|\firstline| \\ \lasthline
+\end{tabular} на одной строке.
+
+\vspace{1cm}
+
+\setlength{\extratabsurround}{2pt}
+\begin{tabular}{|cc|}  \hline
+\textit{Имя} & \textit{телефон}  \\ \hline\hline
+Джон &
+    \begin{tabular}[t]{|cc|}  \firsthline
+    \textit{день} & \multicolumn{1}{c|}{\textit{телефон}} \\ \hline\hline
+    среда & 5554434 \\ \hline
+    понедельник &
+        \begin{tabular}[t]{|cc|}  \firsthline
+        \textit{время} & \textit{телефон} \\ \hline\hline
+        8--10 & 5520104 \\ 1--5 & 2425588 \\ \lasthline
+\end{tabular} \\ \lasthline
+\end{tabular} \\ \hline
+Мартин &
+    \begin{tabular}[t]{|cp{4.5cm}|}  \firsthline
+    \textit{телефон} & \multicolumn{1}{c|}{\itshape инструкции} \\ \hline\hline
+    3356677 & Наша должна передать сообщение \\ \lasthline
+    \end{tabular} \\ \hline
+Петя &
+    \begin{tabular}[t]{|cl|}  \firsthline
+    \textit{месяц} & \multicolumn{1}{c|}{\itshape телефон} \\ \hline\hline
+    сентябрь--май & 5554434 \\ июнь & нет телефона \\
+    июль--август & 2211456 \\ \lasthline
+    \end{tabular} \\ \hline
+\end{tabular}
+
+\vspace{1cm}
+
+% НЕПРАВИЛЬНО 
+\begin{tabular}{||cc||c|c||}
+    \hhline{|t:==:==:t|}
+    a & b & c & d \\ \hhline{|:==||~|~||}
+    1 & 2 & 3 & 4 \\ \hhline{#==#~|=#}
+    i & j & k & l \\ \hhline{||--||--||}
+    w & x & y & z \\ \hhline{|b:==:b:==:b|}
+\end{tabular}
+
+\vspace{1cm}
+
+\[ \begin{array}({cc}) a & b \\ c & d \end{array} \]
+
+\vspace{1cm}
+
+\newcolumntype{L}{>{$}l<{$}}
+\[ f(x) = \begin{array}\{{lL}.
+    1,        & если  $x = 0$ \\
+    \sin(x)/x & иначе
+    \end{array} \]
+
+\vspace{1cm}
+
+\[\begin{array}[t]({c}) 1\\2\\3 \end{array}
+\begin{array}[c]({c}) 4\\5\\6 \end{array}
+\begin{array}[b]({c}) 7\\8\\9 \end{array}
+\neq
+\left (\begin{array}[t]{c} 1\\2\\3 \end{array}\right)
+\left (\begin{array}[c]{c} 4\\5\\6 \end{array}\right) 
+\left (\begin{array}[b]{c} 7\\8\\9 \end{array}\right) \]
+
+\vspace{1cm}
+
+\setlength{\extratabsurround}{1pt}
+\begin{tabularx}{160pt}{|c|X|X|} \hline
+\multicolumn{2}{|c|}{1 и 2} & 3 \\ \hline
+1 & Ширина колонки зависит от ширины таблицы 
+  & Колонки 2 и 3 имеют одинаковую ширину \\ \hline
+\end{tabularx}
+
+\vspace{1cm}
+
+% ДОДЕЛАТЬ
+\begin{longtable}[c]{|*{3}{>{\ttfamily}cl}|}
+\caption{Коды языков народов мира}\label{t:LongTable} \\ \hline
+\multicolumn{6}{|c|}{Коды языков (ISO 639:1988)} \\
+\textrm{код}&язык&\textrm{код}&язык&\textrm{код}&язык \\ \hline 
+                                                    \endfirsthead \hline
+\multicolumn{6}{|c|}{\small\slshape (продолжение)} \\ \hline
+\textrm{код}&язык&\textrm{код}&язык&\textrm{код}&язык \\ \hline 
+                                                    \endhead \hline
+\multicolumn{6}{|r|}{\small\slshape продолжение следует} \\ \hline
+                                                    \endfoot \hline
+                                                    \endlastfoot
+
+aa & Afar         & ab & Abhaszian     & af & Afrikaans      \\
+am & Amharic      & ar & Arabic        & as & Assamese       \\
+lt & Lithuanian   & lv & Latvian, Lettish & &                \\
+\newpage
+mg & Malagasy     & mi & Maori         & mk & Macedonian     \\
+zh & Chinese      & zu & Zulu          & &                  \\
+\end{longtable}
+
+\vspace{1cm}
+
+\begin{tabular}{|c|l|c|}
+    \hline
+    \multicolumn{3}{|>{\columncolor{blue}}c|}{\color{white}\bfseries Цвет} \\ \hline
+    A & \cellcolor{yellow}\textbf{B} & \cellcolor{green}\textit{C} \\ \hline
+    100 & 10 & 1 \\ \hline
+\end{tabular}
+
+\vspace{1cm}
+
+\begin{tabular}[t]{|c|>{\bfseries}l|>{\itshape}c|}
+\rowcolor[gray]{0.7}  \hline A   & B  & C  \\
+                      \hline 100 & 10 & 1 \\
+\rowcolor[gray]{0.85} \hline 200 & 20 & 2 \\
+                      \hline 300 & 30 & 3 \\
+\rowcolor[gray]{0.85} \hline 400 & 40 & 3 \\
+                      \hline
+\end{tabular}
+
+\vspace{1cm}
+
+\setlength{\arrayrulewidth}{2pt}
+\arrayrulecolor[gray]{0.7}
+\begin{tabular}[t]{|c|>{\bfseries}l|>{\itshape}c|}
+\arrayrulecolor[gray]{0.3} \hline A & B & C      \\
+\arrayrulecolor[gray]{0.5} \hline 100 & 10 & 1  \\
+                           \hline 200 & 20 & 2  \\
+\arrayrulecolor[gray]{0.3} \hline
+\end{tabular}
+\end{document}

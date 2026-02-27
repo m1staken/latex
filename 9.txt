@@ -1,0 +1,91 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[utf8]{inputenc}   % Кодировка исходного текста (UTF-8).
+\usepackage[T2A]{fontenc}     % Поддержка кириллицы.
+\usepackage{romannum}
+\usepackage[russian]{babel}   % Поддержка русского языка.
+\usepackage{pifont} % Для команд \ding, \dingfill, \dingline, \dinglist
+\usepackage{bbding} % Для дополнительных символов\
+\begin{document}
+
+...например
+{\usefont{T2A}{cmr}{m}{ui}прямого курсива}.
+
+{\fontfamily{cmdh}\selectfont
+Это гарнитура CM Dunhill.}
+
+{\fontfamily{cmfib}\selectfont
+Это гарнитура CM Fibonacci.}
+
+{\fontshape{sl}\selectfont
+Это начертание slanted.}
+
+{\fontshape{sc}\selectfont
+Это начертание Caps and Small Caps.}
+
+Сравните {\fontseries{b}\selectfont Bold} и {\fontseries{bx}\selectfont Bold extended}.
+
+{\fontsize{14.4pt}{4mm}\selectfont
+Ничего себе размерчик!}
+
+Был \textit{наклонный} курсив,
+\renewcommand{\itdefault}{ui}
+стал \textit{прямой}.
+
+Выделенный \emph{текст \emph{внутри} курсива} печатается прямым шрифтом.
+
+\verb|\rmfamily|, \texttt{\string\rmfamily}, \textbf{\string\rmfamily}
+
+\verb|\encodingdefault|=\encodingdefault\\ 
+\verb|\familydefault|=\familydefault\\ 
+\verb|\seriesdefault|=\seriesdefault\\ 
+\verb|\shapedefault|=\shapedefault
+
+\symbol{130} \symbol{146} \symbol{150} \\
+\symbol{'202} \symbol{'222} \symbol{'226} \\
+\symbol{"82} \symbol{"92} \symbol{"96}
+
+Команда \verb|\dj| ({\fontencoding{T1}\selectfont\dj}) определена в кодировке \texttt{T1}.
+
+{Разве $d\mbox{Ю} = \mathit{d\mbox{Ю}}$? }
+
+{\usefont{T1}{pzc}{m}{it} ZapfChancery}\\ 
+{\usefont{T1}{pzc}{m}{n} ZapfChancery}
+
+\ding{"76} это Dingbat "76
+
+A\dingfill{101}Z 
+
+\dingline{36}
+
+\begin{dinglist}{"4A}
+\item 1-я запись 1-го уровня
+\begin{dinglist}{"2E}
+\item 1-я запись 2-го уровня 
+\item 2-я запись 2-го уровня
+\end{dinglist}
+\item 2-я запись 1-го уровня
+\end{dinglist}
+
+\Pisymbol{pzd}{"76}
+
+\begin{Piautolist}{pzd}{192}
+\item 1-я запись 1-го уровня \label{PI}
+\begin{Piautolist}{pzd}{"2E}
+\item 1-я запись 2-го уровня 
+\item 2-я запись 2-го уровня
+\end{Piautolist}
+\item 2-я запись 1-го уровня
+\end{Piautolist}
+
+Ссылка на пункт \ref{PI}.
+
+…не путать с
+{\usefont{T2A}{tud}{m}{it} Рукописным}!
+
+\newcommand{\script}[1]
+{{\usefont{T2A}{tud}{m}{it}#1}}
+
+…не путать с \script{Рукописным}!
+
+\end{document}

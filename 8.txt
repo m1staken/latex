@@ -1,0 +1,32 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage[utf8]{inputenc}   % Кодировка исходного текста (UTF-8).
+\usepackage[T2A]{fontenc}     % Поддержка кириллицы.
+\usepackage{romannum}
+\usepackage[russian]{babel}   % Поддержка русского языка.
+
+\begin{document}
+
+В книге \cite{Ivanov:86} приведено полное описание процесса.
+
+\begin{thebibliography}{99}
+\bibitem{Ivanov:86}
+\emph{А. \,Б. Иванов}. Огурцы на подоконнике. Урюпинск, 1986.
+\end{thebibliography}
+
+Смотри \cite{Ivanov:2001, Petrov:2002}, а также \cite{Sidorov:2003}.
+
+В статье \cite{t21}.
+
+\begin{thebibliography}{99}
+\bibitem[X:93]{t21}
+\emph{Р. \,И. Хамлов}. Устройство РИХ для прокладки туннелей. Наука, 1993.
+\end{thebibliography}
+
+
+\bibitem[X:93]{t21}
+\emph{Р. \,И. Хамлов}.
+\newblock Устройство РИХ для прокладки туннелей.
+\newblock Наука, 1993.
+
+\end{document}
